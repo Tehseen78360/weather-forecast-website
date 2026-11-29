@@ -1,0 +1,6 @@
+{
+  "name": "Smart Weather Forecast",
+  "description": "Real-time global weather forecasting dashboard with 24-hour hourly trends, 7-day outlooks, air quality monitoring, and multi-city comparison powered by Open-Meteo.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
